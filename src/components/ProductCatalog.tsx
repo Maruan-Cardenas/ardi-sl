@@ -51,7 +51,7 @@ export default function ProductCatalog({
           
           <div className="w-full relative group">
             <div className="flex justify-center">
-              <div className="flex flex-wrap items-center justify-center gap-2 px-2 md:px-0 mx-auto bg-white p-2 rounded-xl border border-gray-200 shadow-sm">
+              <div className="flex flex-wrap items-center justify-center gap-2 px-2 md:px-0 mx-auto bg-slate-100 p-2 rounded-xl border border-gray-200 shadow-sm">
                 
                 <button
                   onClick={() => setActiveCategory("TODOS")}
@@ -98,12 +98,12 @@ export default function ProductCatalog({
                 />
                 
                 {/* Overlay Badge */}
-                <div className="absolute top-4 left-4">
+                {/* <div className="absolute top-4 left-4">
                   <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-blue-900 text-white text-xs font-bold uppercase tracking-wider shadow-sm">
                     <Settings2 className="w-3.5 h-3.5" />
                     {dictionary.components.catalog.badgeCustom}
                   </span>
-                </div>
+                </div> */}
               </div>
 
               {/* Product Content Area */}

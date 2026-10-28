@@ -44,9 +44,7 @@ export default function AboutSection() {
 
             <p className="text-sm text-gray-500 leading-relaxed">
               Nuestro valor diferencial reside en el dominio exhaustivo de la calderería fina y la soldadura sanitaria
-              TIG con purga de argón interior. No somos meros distribuidores: construimos cada cuba, cada arcón desuerador
-              y cada línea de prensado a partir de chapa y perfiles de aceros nobles AISI 304 y 316L, dotando a cada equipo
-              de robustez mecánica y acabados sanitarios impecables sin recovecos.
+              TIG.
             </p>
 
             {/* Highlights */}

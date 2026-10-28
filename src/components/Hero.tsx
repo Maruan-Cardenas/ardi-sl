@@ -40,7 +40,7 @@ export default function Hero() {
             <span className="text-blue-700">
               {dictionary.components.hero.titleHighlight}
             </span>{" "}
-            para Queserías
+            para Alimentación
           </h1>
           
           <div className="w-16 h-1.5 bg-blue-700 mb-6"></div>

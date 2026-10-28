@@ -2,10 +2,10 @@ export const COMPANY = {
   name: "ARDI S.L.",
   legalName: "ARDI, S.L.",
   cif: "B20XXXXXX",
-  tagline: "Calderería y Maquinaria en Acero Inoxidable para Queserías y Sector Industrial",
+  tagline: "Calderería y Maquinaria en Acero Inoxidable para Alimentación y Sector Industrial",
   slogan: "Innovación higiénica, robustez artesanal y precisión en acero inoxidable",
   description:
-    "Con más de 30 años de trayectoria en Oiartzun (Gipuzkoa), en ARDI SL diseñamos, fabricamos y ponemos en marcha maquinaria de alta gama en acero inoxidable AISI 304 y AISI 316L para queserías, cooperativas lácteas e industria agroalimentaria. Aportamos soluciones técnicas a medida con calderería de alta precisión y cumplimiento riguroso de la normativa higiénica europea.",
+    "Con más de 30 años de trayectoria en Oiartzun (Gipuzkoa), en ARDI SL diseñamos, fabricamos y ponemos en marcha maquinaria de alta gama en acero inoxidable AISI 304 y AISI 316L para alimentación, cooperativas lácteas e industria agroalimentaria. Aportamos soluciones técnicas a medida con calderería de alta precisión y cumplimiento riguroso de la normativa higiénica europea.",
   foundedYear: 1990,
   yearsOfExperience: 34,
   location: {

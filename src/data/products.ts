@@ -16,10 +16,10 @@ export interface Product {
 export const PRODUCT_CATEGORIES = [
   { id: "Elaboración", label: "Elaboración" },
   { id: "Prensado & Desuerado", label: "Prensado & Desuerado" },
-  { id: "Lavado & Sanidad", label: "Lavado & Sanidad" },
   { id: "Almacenamiento & Distribución", label: "Almacenamiento & Distribución" },
+  { id: "Lavado & Sanidad", label: "Lavado & Sanidad" },
   { id: "Equipamiento Adicional", label: "Equipamiento Adicional" },
-  { id: "Instalación Quesería", label: "Instalación Quesería" }
+  // { id: "Instalación Quesería", label: "Instalación Quesería" }
 ];
 
 export const PRODUCTS: Product[] = [
@@ -49,22 +49,22 @@ export const PRODUCTS: Product[] = [
     options: [],
     images: ["images/DISTRIBUIDOR-DE-LECHE/SISTEMA-DE-LAVADO-AUTOMATICO-1.jpg"]
   },
-  {
-    id: "ISOTHERMAL-MILK-TANKS-p169794212",
-    name: "TANQUES DE LECHE ISOTERMOS",
-    shortDescription: "Depósitos isotérmicos para leche, cilíndricos y verticales, fabricados en acero inoxidable, equipados con bola de limpieza, agitador, boca de hombre y válvula de salida de mariposa.",
-    fullDescription: "Depósitos isotérmicos para leche, cilíndricos y verticales, fabricados en acero inoxidable, equipados con bola de limpieza, agitador, boca de hombre y válvula de salida de mariposa.",
-    category: "Instalación Quesería",
-    image: "/images/INSTALACION-QUESERIA/TANQUES-DE-LECHE-ISOTERMOS.jpg",
-    badge: "Tienda",
-    specs: [],
-    features: [],
-    options: [],
-    images: ["/images/INSTALACION-QUESERIA/TANQUES-DE-LECHE-ISOTERMOS.jpg"]
-  },
+  // {
+  //   id: "ISOTHERMAL-MILK-TANKS-p169794212",
+  //   name: "TANQUES DE LECHE ISOTERMOS",
+  //   shortDescription: "Depósitos isotérmicos para leche, cilíndricos y verticales, fabricados en acero inoxidable, equipados con bola de limpieza, agitador, boca de hombre y válvula de salida de mariposa.",
+  //   fullDescription: "Depósitos isotérmicos para leche, cilíndricos y verticales, fabricados en acero inoxidable, equipados con bola de limpieza, agitador, boca de hombre y válvula de salida de mariposa.",
+  //   category: "Instalación Quesería",
+  //   image: "/images/INSTALACION-QUESERIA/TANQUES-DE-LECHE-ISOTERMOS.jpg",
+  //   badge: "Tienda",
+  //   specs: [],
+  //   features: [],
+  //   options: [],
+  //   images: ["/images/INSTALACION-QUESERIA/TANQUES-DE-LECHE-ISOTERMOS.jpg"]
+  // },
   {
     id: "GUIAS-AJUSTABLES-p169794211",
-    name: "GUÍAS DE AJUSTABLES",
+    name: "GUÍAS AJUSTABLES",
     shortDescription: "Guías ajustables para distintos moldes y tapas.",
     fullDescription: "Guías ajustables para distintos moldes y tapas.",
     category: "Lavado & Sanidad",
@@ -80,13 +80,13 @@ export const PRODUCTS: Product[] = [
     name: "BOMBA LOBULAR",
     shortDescription: "Lleva la cuajada de la cuba a la llenadora.",
     fullDescription: "Lleva la cuajada de la cuba a la llenadora.",
-    category: "Instalación Quesería",
+    category: "Equipamiento Adicional",
     image: "images/INSTALACION-QUESERIA/BOMBA-LOBULAR-1.jpg",
     badge: "Tienda",
     specs: [],
     features: [],
     options: [],
-    images: ["images/INSTALACION-QUESERIA/BOMBA-LOBULAR-1.jpg"]
+    images: ["images/INSTALACION-QUESERIA/BOMBA-LOBULAR-1.jpg", "images/INSTALACION-QUESERIA/BOMBA-LOBULAR-2.jpg", "images/INSTALACION-QUESERIA/BOMBA-LOBULAR-3.jpg"]
   },
   {
     id: "PASTERIZATION-p169794205",
@@ -114,6 +114,19 @@ export const PRODUCTS: Product[] = [
     options: [],
     images: ["images/INSTALACION-QUESERIA/RECEPCION-1.jpg"]
   },
+    {
+    id: "FREGADERO-TUNNEL-p169794202",
+    name: "FREGADERO",
+    shortDescription: "Mueble fregadero de uso profesional fabricado íntegramente en acero inoxidable, diseñado para ofrecer durabilidad, higiene y optimizar el espacio en áreas de lavado o preparación.",
+    fullDescription: "Mueble fregadero de uso profesional fabricado íntegramente en acero inoxidable, diseñado para ofrecer durabilidad, higiene y optimizar el espacio en áreas de lavado o preparación.",
+    category: "Lavado & Sanidad",
+    image: "images/FREGADERO/FREGADERO-1.jpg",
+    badge: "Tienda",
+    specs: [],
+    features: [],
+    options: [],
+    images:["images/FREGADERO/FREGADERO-1.jpg"]
+  },
   {
     id: "WASHING-TUNNEL-p169794202",
     name: "TUNEL DE LAVADO DE MOLDES",
@@ -125,7 +138,7 @@ export const PRODUCTS: Product[] = [
     specs: [],
     features: [],
     options: [],
-    images:["images/TUNEL-DE-LAVADO-DE-MOLDES-MANUAL/TUNEL-DE-LAVADO-DE-MOLDES-1.jpg", "images/TUNEL-DE-LAVADO-DE-MOLDES-MANUAL/TUNEL-DE-LAVADO-DE-MOLDES-2.jpg"]
+    images:["images/TUNEL-DE-LAVADO-DE-MOLDES-MANUAL/TUNEL-DE-LAVADO-DE-MOLDES-1.jpg", "images/TUNEL-DE-LAVADO-DE-MOLDES-MANUAL/TUNEL-DE-LAVADO-DE-MOLDES-2.jpg", "images/TUNEL-DE-LAVADO-DE-MOLDES-MANUAL/TUNEL-DE-LAVADO-DE-MOLDES-3.jpg", "images/TUNEL-DE-LAVADO-DE-MOLDES-MANUAL/TUNEL-DE-LAVADO-DE-MOLDES-4.jpg"]
   },
   {
     id: "BASKETS-p169794198",
@@ -164,7 +177,7 @@ export const PRODUCTS: Product[] = [
     specs: [],
     features: [],
     options: [],
-    images: ["images/YOGURTERA/IMAGE-1.jpg", "images/YOGURTERA/IMAGE-2.jpg", "images/YOGURTERA/IMAGE-3.jpg", "images/YOGURTERA/IMAGE-4.jpg", "images/YOGURTERA/IMAGE-5.jpg",]
+    images: ["images/YOGURTERA/IMAGE-1.jpg", "images/YOGURTERA/IMAGE-2.jpg", "images/YOGURTERA/IMAGE-3.jpg", "images/YOGURTERA/IMAGE-4.jpg", "images/YOGURTERA/IMAGE-5.jpg", "images/YOGURTERA/IMAGE-4.jpg", "images/YOGURTERA/IMAGE-6.jpg"]
   },
   {
     id: "TANK-TO-TRANSPORT-MILK-p169794195",
@@ -177,7 +190,7 @@ export const PRODUCTS: Product[] = [
     specs: [],
     features: [],
     options: [],
-    images: ["images/TANQUE-PARA-TRANSPORTAR-LECHE/IMAGE-1.jpg", "images/TANQUE-PARA-TRANSPORTAR-LECHE/IMAGE-2.jpg", "images/TANQUE-PARA-TRANSPORTAR-LECHE/IMAGE-3.jpg"]
+    images: ["images/TANQUE-PARA-TRANSPORTAR-LECHE/IMAGE-1.jpg", "images/TANQUE-PARA-TRANSPORTAR-LECHE/IMAGE-2.jpg", "images/TANQUE-PARA-TRANSPORTAR-LECHE/IMAGE-3.jpg", "images/TANQUE-PARA-TRANSPORTAR-LECHE/IMAGE-4.jpg", "images/TANQUE-PARA-TRANSPORTAR-LECHE/IMAGE-5.jpg"]
   },
   {
     id: "TANK-PASTERIZATION-p169794194",
@@ -190,7 +203,7 @@ export const PRODUCTS: Product[] = [
     specs: [],
     features: [],
     options: [],
-    images: ["/images/CUBAS/CUBA-PASTERIZADORA-1.jpg","/images/CUBAS/CUBA-PASTERIZADORA-2.jpg","/images/CUBAS/CUBA-PASTERIZADORA-3.jpg"]
+    images: ["/images/CUBAS/CUBA-PASTERIZADORA-1.jpg","/images/CUBAS/CUBA-PASTERIZADORA-2.jpg","/images/CUBAS/CUBA-PASTERIZADORA-3.jpg", "/images/CUBAS/CUBA-PASTERIZADORA-4.jpg", "/images/CUBAS/CUBA-PASTERIZADORA-5.jpg", "/images/CUBAS/CUBA-PASTERIZADORA-6.jpg", "/images/CUBAS/CUBA-PASTERIZADORA-7.jpg", "/images/CUBAS/CUBA-PASTERIZADORA-8.jpg"]
   },
   {
     id: "BASKETS-p169794193",
@@ -216,7 +229,7 @@ export const PRODUCTS: Product[] = [
     specs: [],
     features: [],
     options: [],
-    images: ["images/DEPOSITO-PARA-SALMUERA/IMAGE-1.jpg", "images/DEPOSITO-PARA-SALMUERA/IMAGE-2.jpg", "images/DEPOSITO-PARA-SALMUERA/IMAGE-3.jpg", "images/DEPOSITO-PARA-SALMUERA/IMAGE-4.jpg"]
+    images: ["images/DEPOSITO-PARA-SALMUERA/IMAGE-1.jpg", "images/DEPOSITO-PARA-SALMUERA/IMAGE-2.jpg", "images/DEPOSITO-PARA-SALMUERA/IMAGE-3.jpg", "images/DEPOSITO-PARA-SALMUERA/IMAGE-4.jpg", "images/DEPOSITO-PARA-SALMUERA/IMAGE-5.jpg", "images/DEPOSITO-PARA-SALMUERA/IMAGE-6.jpg"]
   },
   {
     id: "VERTICAL-PNEUMATIC-PRESS-p169794191",
@@ -242,7 +255,7 @@ export const PRODUCTS: Product[] = [
     specs: [],
     features: [],
     options: [],
-    images: ["/images/MESAS-DE-ELABORACION/MESAS-DE-ELABORACION-1.jpg", "/images/MESAS-DE-ELABORACION/MESAS-DE-ELABORACION-2.jpg", "/images/MESAS-DE-ELABORACION/MESAS-DE-ELABORACION-3.jpg", "/images/MESAS-DE-ELABORACION/MESAS-DE-ELABORACION-4.jpg"]
+    images: ["/images/MESAS-DE-ELABORACION/MESAS-DE-ELABORACION-1.jpg", "/images/MESAS-DE-ELABORACION/MESAS-DE-ELABORACION-2.jpg", "/images/MESAS-DE-ELABORACION/MESAS-DE-ELABORACION-3.jpg", "/images/MESAS-DE-ELABORACION/MESAS-DE-ELABORACION-4.jpg", "/images/MESAS-DE-ELABORACION/MESAS-DE-ELABORACION-5.jpg", "/images/MESAS-DE-ELABORACION/MESAS-DE-ELABORACION-6.jpg"]
   },
   {
     id: "HORIZONTAL-PNEUMATIC-PRESS-p169794187",
@@ -255,7 +268,19 @@ export const PRODUCTS: Product[] = [
     specs: [],
     features: [],
     options: [],
-    images: ["images/PRENSAS/PRENSA-NEUMATICA-HORIZONTAL-1.jpg", "images/PRENSAS/PRENSA-NEUMATICA-HORIZONTAL-2.jpg", "images/PRENSAS/PRENSA-NEUMATICA-HORIZONTAL-3.jpg", "images/PRENSAS/PRENSA-NEUMATICA-HORIZONTAL-4.jpg"]
+    images: ["images/PRENSAS/PRENSA-NEUMATICA-HORIZONTAL-1.jpg", "images/PRENSAS/PRENSA-NEUMATICA-HORIZONTAL-2.jpg", "images/PRENSAS/PRENSA-NEUMATICA-HORIZONTAL-3.jpg", "images/PRENSAS/PRENSA-NEUMATICA-HORIZONTAL-4.jpg", "images/PRENSAS/PRENSA-NEUMATICA-HORIZONTAL-5.jpg"]
+  },
+  {
+    id: "LLENADORA-p165494186",
+    name: "LLENADORA",
+    shortDescription: "Se trata de un equipo industrial automático de alta capacidad, diseñado para el llenado y dosificación automatizada de productos líquidos o viscosos (como yogures, cuajadas, cremas o sueros) en envases o cubos.",
+    fullDescription: "Se trata de un equipo industrial automático de alta capacidad, diseñado para el llenado y dosificación automatizada de productos líquidos o viscosos (como yogures, cuajadas, cremas o sueros) en envases o cubos.",
+    category: "Elaboración",
+    image: "images/LLENADORA/LLENADORA-1.jpg",
+    badge: "Tienda",
+    specs: [],
+    features: [],
+    options: []
   },
   {
     id: "PLATE-PASTERIZER-p169794186",
@@ -281,7 +306,7 @@ export const PRODUCTS: Product[] = [
     specs: [],
     features: [],
     options: [],
-    images: ["/images/CUBAS/CUBA-HOLANDESA-1.jpg","/images/CUBAS/CUBA-HOLANDESA-2.jpg","/images/CUBAS/CUBA-HOLANDESA-3.jpg"]
+    images: ["/images/CUBAS/CUBA-HOLANDESA-1.jpg","/images/CUBAS/CUBA-HOLANDESA-2.jpg","/images/CUBAS/CUBA-HOLANDESA-3.jpg","/images/CUBAS/CUBA-HOLANDESA-4.jpg","/images/CUBAS/CUBA-HOLANDESA-5.jpg"]
   },
 
   {
@@ -360,7 +385,7 @@ export const PRODUCTS: Product[] = [
     specs: [],
     features: [],
     options: [],
-    images: ["/images/CUBAS/CUBA-DOBLECERO-CERRADA-1.jpg"]
+    images: ["/images/CUBAS/CUBA-DOBLECERO-CERRADA-1.jpg", "/images/CUBAS/CUBA-DOBLECERO-CERRADA-2.jpg"]
   },
   {
     id: "TANK-MANUEL-p169794172",
@@ -373,7 +398,20 @@ export const PRODUCTS: Product[] = [
     specs: [],
     features: [],
     options: [],
-    images: ["/images/CUBAS/CUBA-MANUAL-1.jpg","/images/CUBAS/CUBA-MANUAL-2.jpg","/images/CUBAS/CUBA-MANUAL-3.jpg"]
+    images: ["/images/CUBAS/CUBA-MANUAL-1.jpg","/images/CUBAS/CUBA-MANUAL-2.jpg","/images/CUBAS/CUBA-MANUAL-3.jpg","/images/CUBAS/CUBA-MANUAL-3.jpg"]
+  },
+   {
+    id: "TANK-MANUEL-p1697147172",
+    name: "CUBA MEDIA CAñA",
+    shortDescription: "La cuba media caña es un equipo industrial de alta eficiencia fabricado íntegramente en acero inoxidable, diseñado específicamente para optimizar los procesos de elaboración en la industria láctea y quesera. Su geometría horizontal en forma de media caña permite un tratamiento suave y homogéneo de la leche, facilitando las etapas clave de coagulación, corte y desuerado de la cuajada.",
+    fullDescription: "La cuba media caña es un equipo industrial de alta eficiencia fabricado íntegramente en acero inoxidable, diseñado específicamente para optimizar los procesos de elaboración en la industria láctea y quesera. Su geometría horizontal en forma de media caña permite un tratamiento suave y homogéneo de la leche, facilitando las etapas clave de coagulación, corte y desuerado de la cuajada.",
+    category: "Elaboración",
+    image: "/images/CUBAS/CUBA-MEDIA-CAñA-1.jpg",
+    badge: "Tienda",
+    specs: [],
+    features: [],
+    options: [],
+    images: ["/images/CUBAS/CUBA-MEDIA-CAñA-1.jpg", "/images/CUBAS/CUBA-MEDIA-CAñA-2.jpg"]
   },
   {
     id: "Deposito-interior-p169794216",
@@ -401,31 +439,55 @@ export const PRODUCTS: Product[] = [
     options: [],
     images: ["/images/DISTRIBUIDOR-DE-LECHE/CASA-DE-MADERA-1.jpg"]
   },
-  {
-    id: "CIP-DE-LIMPIEZA-p169794211",
-    name: "CIP DE LIMPIEZA",
-    shortDescription: "1 depósito de CIP de limpieza en acero inoxidable dividido en tres secciones con bocas de hombre; para detergente, ácido y presostato.",
-    fullDescription: "1 depósito de CIP de limpieza en acero inoxidable dividido en tres secciones con bocas de hombre; para detergente, ácido y presostato.",
-    category: "Instalación Quesería",
-    image: "images/INSTALACION-QUESERIA/CIP-DE-LIMPIEZA.jpg",
+  // {
+  //   id: "CIP-DE-LIMPIEZA-p169794211",
+  //   name: "CIP DE LIMPIEZA",
+  //   shortDescription: "1 depósito de CIP de limpieza en acero inoxidable dividido en tres secciones con bocas de hombre; para detergente, ácido y presostato.",
+  //   fullDescription: "1 depósito de CIP de limpieza en acero inoxidable dividido en tres secciones con bocas de hombre; para detergente, ácido y presostato.",
+  //   category: "Instalación Quesería",
+  //   image: "images/INSTALACION-QUESERIA/CIP-DE-LIMPIEZA.jpg",
+  //   badge: "Tienda",
+  //   specs: [],
+  //   features: [],
+  //   options: [],
+  //   images: ["images/INSTALACION-QUESERIA/CIP-DE-LIMPIEZA.jpg"]
+  // },
+  // {
+  //   id: "CUAJADO-p169794206",
+  //   name: "CUAJADO",
+  //   shortDescription: "Se cuaja la leche en una cuba mecanizada y elevada, y despúes con una bomba lobular se lleva la cuajada a la llenadora de moldes.",
+  //   fullDescription: "Se cuaja la leche en una cuba mecanizada y elevada, y despúes con una bomba lobular se lleva la cuajada a la llenadora de moldes",
+  //   category: "Instalación Quesería",
+  //   image: "images/INSTALACION-QUESERIA/CUAJADO.jpg",
+  //   badge: "Tienda",
+  //   specs: [],
+  //   features: [],
+  //   options: [],
+  //   images: ["images/INSTALACION-QUESERIA/CUAJADO.jpg"]
+  // },
+    {
+    id: "MANTEQUILLERA-p1979254203",
+    name: "MANTEQUILLERA",
+    shortDescription: "Compacta y fácil de usar. Adecuada para uso artesanal o semiprofesional. Todas las piezas en contacto con la leche están fabricadas en acero inoxidable AISI 304. Tapa de acero inoxidable con ventana transparente para controlar el proceso de batido. Variador de velocidad, desagüe de rebose, interruptor de seguridad en la tapa.",
+    fullDescription: "Compacta y fácil de usar. Adecuada para uso artesanal o semiprofesional. Todas las piezas en contacto con la leche están fabricadas en acero inoxidable AISI 304. Tapa de acero inoxidable con ventana transparente para controlar el proceso de batido. Variador de velocidad, desagüe de rebose, interruptor de seguridad en la tapa.",
+    category: "Equipamiento Adicional",
+    image: "images/MANTEQUILLERA/MANTEQUILLERA-1.jpg",
     badge: "Tienda",
     specs: [],
     features: [],
     options: [],
-    images: ["images/INSTALACION-QUESERIA/CIP-DE-LIMPIEZA.jpg"]
   },
   {
-    id: "CUAJADO-p169794206",
-    name: "CUAJADO",
-    shortDescription: "Se cuaja la leche en una cuba mecanizada y elevada, y despúes con una bomba lobular se lleva la cuajada a la llenadora de moldes.",
-    fullDescription: "Se cuaja la leche en una cuba mecanizada y elevada, y despúes con una bomba lobular se lleva la cuajada a la llenadora de moldes",
-    category: "Instalación Quesería",
-    image: "images/INSTALACION-QUESERIA/CUAJADO.jpg",
+    id: "DESNATADORA-p19794203",
+    name: "DESNATADORA",
+    shortDescription: "Desnatadora electrica facil de usar. Adecuadas para producciones pequeñas y medianas. Todas las piezas en contacto con la leche están fabricadas en acero inoxidable AISI 304. Todas las piezas mecánicas se pueden desmontar fácilmente para su limpieza.",
+    fullDescription: "Desnatadora electrica facil de usar. Adecuadas para producciones pequeñas y medianas. Todas las piezas en contacto con la leche están fabricadas en acero inoxidable AISI 304. Todas las piezas mecánicas se pueden desmontar fácilmente para su limpieza.",
+    category: "Equipamiento Adicional",
+    image: "images/DESNATADORA/DESNATADORA-1.jpg",
     badge: "Tienda",
     specs: [],
     features: [],
     options: [],
-    images: ["images/INSTALACION-QUESERIA/CUAJADO.jpg"]
   },
   {
     id: "CARROS-PORTA-CESTILLOS-p169794203",
@@ -464,7 +526,7 @@ export const PRODUCTS: Product[] = [
     specs: [],
     features: [],
     options: [],
-    images: ["/images/CUBAS/PLATAFORMA-1.jpg"]
+    images: ["/images/CUBAS/PLATAFORMA-1.jpg", "/images/CUBAS/PLATAFORMA-2.jpg"]
   },
   {
     id: "CUBA-HOLANDESA-ELEVADA-p169794184",
@@ -477,7 +539,7 @@ export const PRODUCTS: Product[] = [
     specs: [],
     features: [],
     options: [],
-    images: ["/images/CUBAS/CUBA-HOLANDESA-ELEVADA-1.jpg"]
+    images: ["/images/CUBAS/CUBA-HOLANDESA-ELEVADA-1.jpg", "/images/CUBAS/CUBA-HOLANDESA-ELEVADA-2.jpg"]
   },
   {
     id: "PRE-PRENSADO-NEUMATICO-p169794183",

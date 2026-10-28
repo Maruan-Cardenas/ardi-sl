@@ -36,8 +36,7 @@ export default function Footer() {
             </div>
 
             <p className="text-slate-400 text-xs leading-relaxed max-w-sm">
-              Desde 1990 fabricando maquinaria en acero inoxidable AISI 304/316L para queserías y la industria
-              agroalimentaria. Ingeniería propia, solidez mecánica y compromiso sanitario.
+              Desde 1990 fabricando maquinaria en acero inoxidable AISI 304/316L para alimentación. Ingeniería propia, solidez mecánica y compromiso sanitario.
             </p>
 
             <div className="pt-2 flex items-center gap-2 text-slate-300">

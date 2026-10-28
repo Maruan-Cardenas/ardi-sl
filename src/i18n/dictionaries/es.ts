@@ -8,9 +8,9 @@ export const es = {
     sendMessage: "Enviar Mensaje",
   },
   company: {
-    tagline: "Calderería y Maquinaria en Acero Inoxidable para Queserías y Sector Industrial",
+    tagline: "Calderería y Maquinaria en Acero Inoxidable para Alimentación y Sector Industrial",
     slogan: "Innovación higiénica, robustez artesanal y precisión en acero inoxidable",
-    description: "Con más de 30 años de trayectoria en Oiartzun (Gipuzkoa), en ARDI SL diseñamos, fabricamos y ponemos en marcha maquinaria de alta gama en acero inoxidable AISI 304 y AISI 316L para queserías, cooperativas lácteas e industria agroalimentaria. Aportamos soluciones técnicas a medida con calderería de alta precisión y cumplimiento riguroso de la normativa higiénica europea.",
+    description: "Con más de 30 años de trayectoria en Oiartzun (Gipuzkoa), en ARDI SL diseñamos, fabricamos y ponemos en marcha maquinaria de alta gama en acero inoxidable AISI 304 y AISI 316L para alimentación, cooperativas lácteas e industria agroalimentaria. Aportamos soluciones técnicas a medida con calderería de alta precisión y cumplimiento riguroso de la normativa higiénica europea.",
     stats: {
       expLabel: "Años de experiencia",
       expSub: "Fabricando en Oiartzun",
@@ -192,7 +192,7 @@ export const es = {
         { label: "Instrumentación", value: "Caudalímetro electromagnético de alta precisión y manómetros sanitarios" }
       ],
       features: [
-        "Curvado en frío y soldaduras orbitales con purga de argón interior libre de costuras.",
+        "Curvado en frío y soldaduras orbitales.",
         "Diseño CIP 100% autodrenante sin retenciones de fluido ni esquinas vivas.",
         "Panel de maniobra con sinóptico de flujo visual para evitar errores de trasvase.",
         "Montaje en bastidor modular móvil o fijación mural perimetral."
@@ -285,7 +285,7 @@ export const es = {
       sinceBadge: "Desde 1990",
       titleStart: "Maquinaria y Calderería en ",
       titleHighlight: "Acero Inoxidable",
-      titleEnd: " para Queserías",
+      titleEnd: " para Alimentación",
       descStart: "Especialistas en el diseño, fabricación a medida y montaje de cubas de cuajado, arcones desueradores, prensas y líneas automáticas. Calidad certificada en ",
       descHighlight: "AISI 304 y AISI 316L",
       descEnd: " para obradores artesanos y grandes plantas industriales.",
@@ -316,7 +316,7 @@ export const es = {
       desc1Mid: ", en ",
       desc1Highlight2: "ARDI SL",
       desc1End: " nos hemos consolidado como referente en el diseño y fabricación integral de maquinaria en acero inoxidable para la industria láctea, quesera y alimentaria.",
-      desc2: "Nuestro valor diferencial reside en el dominio exhaustivo de la calderería fina y la soldadura sanitaria TIG con purga de argón interior. No somos meros distribuidores: construimos cada cuba, cada arcón desuerador y cada línea de prensado a partir de chapa y perfiles de aceros nobles AISI 304 y 316L, dotando a cada equipo de robustez mecánica y acabados sanitarios impecables sin recovecos.",
+      desc2: "Nuestro valor diferencial reside en el dominio exhaustivo de la calderería fina y la soldadura sanitaria TIG.",
       ceTitle: "Marcado CE Oficial",
       ceDesc: "Cumplimiento estricto de la directiva de máquinas 2006/42/CE.",
       steelTitle: "Acero AISI 316L",
@@ -382,7 +382,7 @@ export const es = {
     },
     footer: {
       brandSub: "Maquinaria & Calderería Inox",
-      brandDesc: "Desde 1990 fabricando maquinaria en acero inoxidable AISI 304/316L para queserías y la industria agroalimentaria. Ingeniería propia, solidez mecánica y compromiso sanitario.",
+      brandDesc: "Desde 1990 fabricando maquinaria en acero inoxidable AISI 304/316L para alimentación y la industria agroalimentaria. Ingeniería propia, solidez mecánica y compromiso sanitario.",
       ceMark: "Marcado CE según Directiva 2006/42/CE",
       navTitle: "Navegación",
       navHome: "Inicio",

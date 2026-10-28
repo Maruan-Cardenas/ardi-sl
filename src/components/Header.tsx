@@ -109,13 +109,13 @@ export default function Header() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
           {/* Logo & Brand Identity */}
           <Link href="#inicio" className="flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-sky-500 rounded-lg p-1">
-            <div className="relative w-10 h-10 rounded-lg bg-gradient-to-br from-sky-500 via-sky-600 to-slate-800 p-0.5 shadow-md shadow-sky-900/30">
+            {/* <div className="relative w-10 h-10 rounded-lg bg-gradient-to-br from-sky-500 via-sky-600 to-slate-800 p-0.5 shadow-md shadow-sky-900/30">
               <div className="w-full h-full bg-slate-950 rounded-[7px] flex items-center justify-center">
                 <span className="font-mono font-black text-sky-400 text-lg tracking-wider group-hover:scale-110 transition-transform">
                   A
                 </span>
               </div>
-            </div>
+            </div> */}
             <div className="flex flex-col">
               <div className="flex items-center gap-1.5">
                 <span className="text-xl font-bold tracking-tight text-white group-hover:text-sky-400 transition-colors">
