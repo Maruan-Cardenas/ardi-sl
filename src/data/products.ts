@@ -42,12 +42,12 @@ export const PRODUCTS: Product[] = [
     shortDescription: "Cubas pasterizadoras de distintas capacidades, construidas en acero inoxidable, doble cámara con serpentín. Resistencias eléctricas, agitador eléctrico con paletas, cuadro de control con termostatos eléctricos para la regulación de temperatura. Enfriamiento mediante agua perdida.",
     fullDescription: "Cubas pasterizadoras de distintas capacidades, construidas en acero inoxidable, doble cámara con serpentín. Resistencias eléctricas, agitador eléctrico con paletas, cuadro de control con termostatos eléctricos para la regulación de temperatura. Enfriamiento mediante agua perdida.",
     category: "Elaboración",
-    image: "/images/CUBAS/CUBA-PASTERIZADORA-1.jpg",
+    image: "/images/CUBAS/CUBA-PASTERIZADORA-5.jpg",
     badge: "Tienda",
     specs: [],
     features: [],
     options: [],
-    images: ["/images/CUBAS/CUBA-PASTERIZADORA-1.jpg","/images/CUBAS/CUBA-PASTERIZADORA-2.jpg","/images/CUBAS/CUBA-PASTERIZADORA-3.jpg", "/images/CUBAS/CUBA-PASTERIZADORA-4.jpg", "/images/CUBAS/CUBA-PASTERIZADORA-5.jpg", "/images/CUBAS/CUBA-PASTERIZADORA-6.jpg", "/images/CUBAS/CUBA-PASTERIZADORA-7.jpg", "/images/CUBAS/CUBA-PASTERIZADORA-8.jpg"]
+    // images: ["/images/CUBAS/CUBA-PASTERIZADORA-1.jpg","/images/CUBAS/CUBA-PASTERIZADORA-2.jpg","/images/CUBAS/CUBA-PASTERIZADORA-3.jpg", "/images/CUBAS/CUBA-PASTERIZADORA-4.jpg", "/images/CUBAS/CUBA-PASTERIZADORA-5.jpg", "/images/CUBAS/CUBA-PASTERIZADORA-6.jpg", "/images/CUBAS/CUBA-PASTERIZADORA-7.jpg", "/images/CUBAS/CUBA-PASTERIZADORA-8.jpg"]
   },
     {
     id: "TANK-MANUEL-p1697147172",
@@ -73,7 +73,20 @@ export const PRODUCTS: Product[] = [
     specs: [],
     features: [],
     options: [],
-    images: ["/images/CUBAS/CUBA-HOLANDESA-1.jpg","/images/CUBAS/CUBA-HOLANDESA-2.jpg","/images/CUBAS/CUBA-HOLANDESA-3.jpg","/images/CUBAS/CUBA-HOLANDESA-4.jpg","/images/CUBAS/CUBA-HOLANDESA-5.jpg"]
+    images: ["/images/CUBAS/CUBA-HOLANDESA-1.jpg","/images/CUBAS/CUBA-HOLANDESA-2.jpg","/images/CUBAS/CUBA-HOLANDESA-4.jpg","/images/CUBAS/CUBA-HOLANDESA-5.jpg"]
+  },
+  {
+    id: "CUBA-HOLANDESA-ELEVADA-p169794184",
+    name: "CUBA HOLANDESA ELEVADA",
+    shortDescription: "Cuba holandesa elevada para facilitar varias elaboraciones continuas.",
+    fullDescription: "Cuba holandesa elevada para facilitar varias elaboraciones continuas.",
+    category: "Elaboración",
+    image: "/images/CUBAS/CUBA-HOLANDESA-ELEVADA-1.jpg",
+    badge: "Tienda",
+    specs: [],
+    features: [],
+    options: [],
+    images: ["/images/CUBAS/CUBA-HOLANDESA-ELEVADA-1.jpg", "/images/CUBAS/CUBA-HOLANDESA-ELEVADA-2.jpg"]
   },
   {
     id: "SEMI-CLOSED-DOUBLECERO-CUBA-p169794174",
@@ -103,7 +116,7 @@ export const PRODUCTS: Product[] = [
   },
    {
     id: "PLATE-PASTERIZER-p169794186",
-    name: "PASTERIZADOR A PLACAS",
+    name: "PASTEURIZADOR A PLACAS",
     shortDescription: "Pasterizador de placas de distintas capacidades con su correspondiente depósito de lanzamiento y limpieza en circuito cerrado, bomba de leche, armarios de control, registrador de temperatura y regulación automática.",
     fullDescription: "Pasterizador de placas de distintas capacidades con su correspondiente depósito de lanzamiento y limpieza en circuito cerrado, bomba de leche, armarios de control, registrador de temperatura y regulación automática.",
     category: "Elaboración",
@@ -112,24 +125,24 @@ export const PRODUCTS: Product[] = [
     specs: [],
     features: [],
     options: [],
-    images: ["images/PASTERIZADOR-A-PLACAS/PASTERIZADOR-A-PLACAS-1.jpg", "images/PASTERIZADOR-A-PLACAS/PASTERIZADOR-A-PLACAS-2.jpg", "images/PASTERIZADOR-A-PLACAS/PASTERIZADOR-A-PLACAS-3.jpg"]
+    images: ["images/PASTERIZADOR-A-PLACAS/PASTERIZADOR-A-PLACAS-1.jpg", "images/PASTERIZADOR-A-PLACAS/PASTERIZADOR-A-PLACAS-2.jpg", "images/PASTERIZADOR-A-PLACAS/PASTERIZADOR-A-PLACAS-3.jpg", "/images/CUBAS/CUBA-PASTERIZADORA-1.jpg","/images/CUBAS/CUBA-PASTERIZADORA-2.jpg","/images/CUBAS/CUBA-PASTERIZADORA-3.jpg", "/images/CUBAS/CUBA-PASTERIZADORA-4.jpg"]
   },
+  // {
+  //   id: "PASTERIZATION-p169794205",
+  //   name: "PASTERIZACIÓN",
+  //   shortDescription: "Desde la recepción se lleva la leche al Pasterizador Pasterizador a placas para tratamiento de leche, con su correspondiente depósito de lanzamiento y limpieza en circuito cerrado, bomba de leche, armarios de control, registrador de temperatura y regulación automática.",
+  //   fullDescription: "Desde la recepción se lleva la leche al Pasterizador.Pasterizador a placas para tratamiento de leche, con su correspondiente depósito de lanzamiento y limpieza en circuito cerrado, bomba de leche, armarios de control, registrador de temperatura y regulación automática.",
+  //   category: "Elaboración",
+  //   image: "images/INSTALACION-QUESERIA/PASTERIZACION-1.jpg",
+  //   badge: "Tienda",
+  //   specs: [],
+  //   features: [],
+  //   options: [],
+  //   images: ["images/INSTALACION-QUESERIA/PASTERIZACION-1.jpg", "images/INSTALACION-QUESERIA/PASTERIZACION-2.jpg", "images/INSTALACION-QUESERIA/PASTERIZACION-3.jpg", "images/INSTALACION-QUESERIA/PASTERIZACION-4.jpg"]
+  // },
   {
-    id: "PASTERIZATION-p169794205",
-    name: "PASTERIZACIÓN",
-    shortDescription: "Desde la recepción se lleva la leche al Pasterizador Pasterizador a placas para tratamiento de leche, con su correspondiente depósito de lanzamiento y limpieza en circuito cerrado, bomba de leche, armarios de control, registrador de temperatura y regulación automática.",
-    fullDescription: "Desde la recepción se lleva la leche al Pasterizador.Pasterizador a placas para tratamiento de leche, con su correspondiente depósito de lanzamiento y limpieza en circuito cerrado, bomba de leche, armarios de control, registrador de temperatura y regulación automática.",
-    category: "Elaboración",
-    image: "images/INSTALACION-QUESERIA/PASTERIZACION-1.jpg",
-    badge: "Tienda",
-    specs: [],
-    features: [],
-    options: [],
-    images: ["images/INSTALACION-QUESERIA/PASTERIZACION-1.jpg", "images/INSTALACION-QUESERIA/PASTERIZACION-2.jpg", "images/INSTALACION-QUESERIA/PASTERIZACION-3.jpg", "images/INSTALACION-QUESERIA/PASTERIZACION-4.jpg"]
-  },
-  {
-    id: "YOGURTH-p169794196",
-    name: "YOGURTERA",
+    id: "YOGURTH-PASTEURIZADOR-p169794196",
+    name: "YOGURTERA Y PASTEURIZADOR ABIERTO",
     shortDescription: "Yogurtera requesonera pasterizadora, de distintas capacidades, construida en acero inoxidable. Yogurtera requesonera pasterizadora de distintas capacidades construidad en acero inoxidable con doble cámara, baño María y calorifugada. Control de temperatura de leche y agua mediante termostatos. Resistencias de 4.500 w, armario eléctrico y agitador. Elevada para facilitar el llenado de tarros y con escalera de acceso.",
     fullDescription: "Yogurtera requesonera pasterizadora, de distintas capacidades, construida en acero inoxidable. Yogurtera requesonera pasterizadora de distintas capacidades construidad en acero inoxidable con doble cámara, baño María y calorifugada. Control de temperatura de leche y agua mediante termostatos. Resistencias de 4.500 w, armario eléctrico y agitador. Elevada para facilitar el llenado de tarros y con escalera de acceso.",
     category: "Elaboración",
@@ -138,7 +151,20 @@ export const PRODUCTS: Product[] = [
     specs: [],
     features: [],
     options: [],
-    images: ["images/YOGURTERA/IMAGE-1.jpg", "images/YOGURTERA/IMAGE-2.jpg", "images/YOGURTERA/IMAGE-3.jpg", "images/YOGURTERA/IMAGE-4.jpg", "images/YOGURTERA/IMAGE-5.jpg", "images/YOGURTERA/IMAGE-4.jpg", "images/YOGURTERA/IMAGE-6.jpg"]
+    images: ["images/YOGURTERA/IMAGE-1.jpg", "images/YOGURTERA/IMAGE-2.jpg", "images/YOGURTERA/IMAGE-3.jpg", "images/YOGURTERA/IMAGE-4.jpg", "images/YOGURTERA/IMAGE-5.jpg", "images/YOGURTERA/IMAGE-4.jpg"]
+  },
+  {
+    id: "Bagger-p169794197",
+    name: "EMBOLSADORA",
+    shortDescription: "Embolsadora de llenado y sellado de bolsas de leche y llenado de botellas de leche. Con su correspondiente dosificador con el que el producto entra mediante una bomba en el cual podemos modificar: el tiempo para llenar de 0,5 lt. hasta 10 lt, Para el llenado de bolsas de leche y botellas los movimientos se realizan a través de un cuadro y pedal eléctrico fabricado por ARDI. El sellado de bolsas se realiza mediante un pedal de muy fácil manejo. La soldadura está dotada de un temporizador y se puede realizar soldaduras en polietileno de 225 mm.",
+    fullDescription: "Embolsadora de llenado y sellado de bolsas de leche y llenado de botellas de leche. Con su correspondiente dosificador con el que el producto entra mediante una bomba en el cual podemos modificar: el tiempo para llenar de 0,5 lt. hasta 10 lt, Para el llenado de bolsas de leche y botellas los movimientos se realizan a través de un cuadro y pedal eléctrico fabricado por ARDI. El sellado de bolsas se realiza mediante un pedal de muy fácil manejo. La soldadura está dotada de un temporizador y se puede realizar soldaduras en polietileno de 225 mm.",
+    category: "Elaboración",
+    image: "images/EMBOLSADORA/IMAGE-1.jpg",
+    badge: "Tienda",
+    specs: [],
+    features: [],
+    options: [],
+    images: ["images/EMBOLSADORA/IMAGE-1.jpg", "images/EMBOLSADORA/IMAGE-2.jpg"]
   },
   {
     id: "ARCON-DESUERADO-Y-PLATAFORMA-p169794178",
@@ -241,19 +267,19 @@ export const PRODUCTS: Product[] = [
   //   options: [],
   //   images: ["/images/INSTALACION-QUESERIA/TANQUES-DE-LECHE-ISOTERMOS.jpg"]
   // },
-  {
-    id: "GUIAS-AJUSTABLES-p169794211",
-    name: "GUÍAS AJUSTABLES",
-    shortDescription: "Guías ajustables para distintos moldes y tapas.",
-    fullDescription: "Guías ajustables para distintos moldes y tapas.",
-    category: "Lavado & Sanidad",
-    image: "images/TUNEL-DE-LAVADO-DE-MOLDES-MANUAL/GUIAS-AJUSTABLES-1.jpg",
-    badge: "Tienda",
-    specs: [],
-    features: [],
-    options: [],
-    images: ["images/TUNEL-DE-LAVADO-DE-MOLDES-MANUAL/GUIAS-AJUSTABLES-1.jpg", "images/TUNEL-DE-LAVADO-DE-MOLDES-MANUAL/GUIAS-AJUSTABLES-2.jpg"]
-  },
+  // {
+  //   id: "GUIAS-AJUSTABLES-p169794211",
+  //   name: "GUÍAS AJUSTABLES",
+  //   shortDescription: "Guías ajustables para distintos moldes y tapas.",
+  //   fullDescription: "Guías ajustables para distintos moldes y tapas.",
+  //   category: "Lavado & Sanidad",
+  //   image: "images/TUNEL-DE-LAVADO-DE-MOLDES-MANUAL/GUIAS-AJUSTABLES-1.jpg",
+  //   badge: "Tienda",
+  //   specs: [],
+  //   features: [],
+  //   options: [],
+  //   images: ["images/TUNEL-DE-LAVADO-DE-MOLDES-MANUAL/GUIAS-AJUSTABLES-1.jpg", "images/TUNEL-DE-LAVADO-DE-MOLDES-MANUAL/GUIAS-AJUSTABLES-2.jpg"]
+  // },
   {
     id: "LOBULAR-BOMB-p169794210",
     name: "BOMBA LOBULAR",
@@ -320,19 +346,6 @@ export const PRODUCTS: Product[] = [
     images: ["images/CESTILLOS/IMAGE-1.jpg", "images/CESTILLOS/IMAGE-2.jpg"]
   },
   {
-    id: "Bagger-p169794197",
-    name: "EMBOLSADORA",
-    shortDescription: "Embolsadora de llenado y sellado de bolsas de leche y llenado de botellas de leche. Con su correspondiente dosificador con el que el producto entra mediante una bomba en el cual podemos modificar: el tiempo para llenar de 0,5 lt. hasta 10 lt, Para el llenado de bolsas de leche y botellas los movimientos se realizan a través de un cuadro y pedal eléctrico fabricado por ARDI. El sellado de bolsas se realiza mediante un pedal de muy fácil manejo. La soldadura está dotada de un temporizador y se puede realizar soldaduras en polietileno de 225 mm.",
-    fullDescription: "Embolsadora de llenado y sellado de bolsas de leche y llenado de botellas de leche. Con su correspondiente dosificador con el que el producto entra mediante una bomba en el cual podemos modificar: el tiempo para llenar de 0,5 lt. hasta 10 lt, Para el llenado de bolsas de leche y botellas los movimientos se realizan a través de un cuadro y pedal eléctrico fabricado por ARDI. El sellado de bolsas se realiza mediante un pedal de muy fácil manejo. La soldadura está dotada de un temporizador y se puede realizar soldaduras en polietileno de 225 mm.",
-    category: "Equipamiento Adicional",
-    image: "images/EMBOLSADORA/IMAGE-1.jpg",
-    badge: "Tienda",
-    specs: [],
-    features: [],
-    options: [],
-    images: ["images/EMBOLSADORA/IMAGE-1.jpg", "images/EMBOLSADORA/IMAGE-2.jpg"]
-  },
-  {
     id: "TANK-TO-TRANSPORT-MILK-p169794195",
     name: "TANQUE PARA TRANSPORTAR LECHE",
     shortDescription: "Tanque para transportar leche, de forma ovalada con distintas capacidades. Con boca de hombre y válvula de salida. Tanques para transportar leche de distintas capacidades, calorifugados y sin calorifugar.",
@@ -369,7 +382,7 @@ export const PRODUCTS: Product[] = [
     specs: [],
     features: [],
     options: [],
-    images: ["images/DEPOSITO-PARA-SALMUERA/IMAGE-1.jpg", "images/DEPOSITO-PARA-SALMUERA/IMAGE-2.jpg", "images/DEPOSITO-PARA-SALMUERA/IMAGE-3.jpg", "images/DEPOSITO-PARA-SALMUERA/IMAGE-4.jpg", "images/DEPOSITO-PARA-SALMUERA/IMAGE-5.jpg", "images/DEPOSITO-PARA-SALMUERA/IMAGE-6.jpg"]
+    images: ["images/DEPOSITO-PARA-SALMUERA/IMAGE-1.jpg", "images/DEPOSITO-PARA-SALMUERA/IMAGE-2.jpg", "images/DEPOSITO-PARA-SALMUERA/IMAGE-3.jpg", "images/DEPOSITO-PARA-SALMUERA/IMAGE-4.jpg"]
   },
   {
     id: "CRAFTING-TABLES-p169794190",
@@ -423,32 +436,32 @@ export const PRODUCTS: Product[] = [
     options: [],
      images: ["/images/ARCON-DESUERADO/ARCON-CON-SISTEMA-NEUMATICO-DE-PRE-PRENSADO-1.jpg"]
   },
-  {
-    id: "WHISK-p169794182",
-    name: "BATIDOR",
-    shortDescription: "Paleta agitadora para batir la leche.",
-    fullDescription: "Paleta agitadora para batir la leche.",
-    category: "Elaboración",
-    image: "/images/CUBAS/BATIDOR-1.jpg",
-    badge: "Tienda",
-    specs: [],
-    features: [],
-    options: [],
-    images: ["/images/CUBAS/BATIDOR-1.jpg"]
-  },
-  {
-    id: "SKI-LIFT-PLATE-p169794181",
-    name: "CHAPA DE REMONTE",
-    shortDescription: "Funciona mediante dos bastones que empujados con el motor remontan la cuajada quedando el suero a un lado y la cuajada a otro.",
-    fullDescription: "Funciona mediante dos bastones que empujados con el motor remontan la cuajada quedando el suero a un lado y la cuajada a otro.",
-    category: "Elaboración",
-    image: "/images/CUBAS/CHAPA-DE-REMONTE-1.jpg",
-    badge: "Tienda",
-    specs: [],
-    features: [],
-    options: [],
-    images: ["/images/CUBAS/CHAPA-DE-REMONTE-1.jpg"]
-  },
+  // {
+  //   id: "WHISK-p169794182",
+  //   name: "BATIDOR",
+  //   shortDescription: "Paleta agitadora para batir la leche.",
+  //   fullDescription: "Paleta agitadora para batir la leche.",
+  //   category: "Elaboración",
+  //   image: "/images/CUBAS/BATIDOR-1.jpg",
+  //   badge: "Tienda",
+  //   specs: [],
+  //   features: [],
+  //   options: [],
+  //   images: ["/images/CUBAS/BATIDOR-1.jpg"]
+  // },
+  // {
+  //   id: "SKI-LIFT-PLATE-p169794181",
+  //   name: "CHAPA DE REMONTE",
+  //   shortDescription: "Funciona mediante dos bastones que empujados con el motor remontan la cuajada quedando el suero a un lado y la cuajada a otro.",
+  //   fullDescription: "Funciona mediante dos bastones que empujados con el motor remontan la cuajada quedando el suero a un lado y la cuajada a otro.",
+  //   category: "Elaboración",
+  //   image: "/images/CUBAS/CHAPA-DE-REMONTE-1.jpg",
+  //   badge: "Tienda",
+  //   specs: [],
+  //   features: [],
+  //   options: [],
+  //   images: ["/images/CUBAS/CHAPA-DE-REMONTE-1.jpg"]
+  // },
   {
     id: "CUTTING-LIRA-p169794180",
     name: "LIRA DE CORTE",
@@ -565,19 +578,6 @@ export const PRODUCTS: Product[] = [
     features: [],
     options: [],
     images: ["/images/CUBAS/PLATAFORMA-1.jpg", "/images/CUBAS/PLATAFORMA-2.jpg"]
-  },
-  {
-    id: "CUBA-HOLANDESA-ELEVADA-p169794184",
-    name: "CUBA HOLANDESA ELEVADA",
-    shortDescription: "Cuba holandesa elevada para facilitar varias elaboraciones continuas.",
-    fullDescription: "Cuba holandesa elevada para facilitar varias elaboraciones continuas.",
-    category: "Elaboración",
-    image: "/images/CUBAS/CUBA-HOLANDESA-ELEVADA-1.jpg",
-    badge: "Tienda",
-    specs: [],
-    features: [],
-    options: [],
-    images: ["/images/CUBAS/CUBA-HOLANDESA-ELEVADA-1.jpg", "/images/CUBAS/CUBA-HOLANDESA-ELEVADA-2.jpg"]
   },
   {
     id: "PRE-PRENSADO-NEUMATICO-p169794183",
