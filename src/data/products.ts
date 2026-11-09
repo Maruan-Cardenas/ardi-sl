@@ -73,7 +73,7 @@ export const PRODUCTS: Product[] = [
     specs: [],
     features: [],
     options: [],
-    images: ["/images/CUBAS/CUBA-HOLANDESA-1.jpg","/images/CUBAS/CUBA-HOLANDESA-2.jpg","/images/CUBAS/CUBA-HOLANDESA-4.jpg","/images/CUBAS/CUBA-HOLANDESA-5.jpg"]
+    images: ["/images/CUBAS/CUBA-HOLANDESA-1.jpg","/images/CUBAS/CUBA-HOLANDESA-2.jpg","/images/CUBAS/CUBA-HOLANDESA-4.jpg","/images/CUBAS/CUBA-HOLANDESA-5.jpg","/images/CUBAS/CUBA-HOLANDESA-6.jpg"]
   },
   {
     id: "CUBA-HOLANDESA-ELEVADA-p169794184",
@@ -282,7 +282,7 @@ export const PRODUCTS: Product[] = [
   // },
   {
     id: "LOBULAR-BOMB-p169794210",
-    name: "BOMBA LOBULAR",
+    name: "BOMBAS",
     shortDescription: "Lleva la cuajada de la cuba a la llenadora.",
     fullDescription: "Lleva la cuajada de la cuba a la llenadora.",
     category: "Equipamiento Adicional",
@@ -553,19 +553,19 @@ export const PRODUCTS: Product[] = [
     options: [],
     images: ["images/CARROS-PORTA-CESTILLOS/IMAGE-1.jpg", "images/CARROS-PORTA-CESTILLOS/IMAGE-2.jpg", "images/CARROS-PORTA-CESTILLOS/IMAGE-3.jpg",]
   },
-  {
-    id: "TUNEL-DE-LAVADO-p169794202",
-    name: "TUNEL DE LAVADO",
-    shortDescription: "Tunel de lavado (moldes, tapas...) de dos secciones, construida en acero inoxidable, con prelavado, lavado y aclarado. LLenado y control de agua automático. Agua calentada por vapor.",
-    fullDescription: "Tunel de lavado (moldes, tapas...) de dos secciones, construida en acero inoxidable, con prelavado, lavado y aclarado. LLenado y control de agua automático. Agua calentada por vapor.",
-    category: "Instalación Quesería",
-    image: "images/INSTALACION-QUESERIA/TUNEL-DE-LAVADO-1.jpg",
-    badge: "Tienda",
-    specs: [],
-    features: [],
-    options: [],
-    images: ["images/INSTALACION-QUESERIA/TUNEL-DE-LAVADO-1.jpg"]
-  },
+  // {
+  //   id: "TUNEL-DE-LAVADO-p169794202",
+  //   name: "TUNEL DE LAVADO",
+  //   shortDescription: "Tunel de lavado (moldes, tapas...) de dos secciones, construida en acero inoxidable, con prelavado, lavado y aclarado. LLenado y control de agua automático. Agua calentada por vapor.",
+  //   fullDescription: "Tunel de lavado (moldes, tapas...) de dos secciones, construida en acero inoxidable, con prelavado, lavado y aclarado. LLenado y control de agua automático. Agua calentada por vapor.",
+  //   category: "Instalación Quesería",
+  //   image: "images/INSTALACION-QUESERIA/TUNEL-DE-LAVADO-1.jpg",
+  //   badge: "Tienda",
+  //   specs: [],
+  //   features: [],
+  //   options: [],
+  //   images: ["images/INSTALACION-QUESERIA/TUNEL-DE-LAVADO-1.jpg"]
+  // },
   {
     id: "PLATAFORMA-p169794185",
     name: "PLATAFORMA",

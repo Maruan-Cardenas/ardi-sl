@@ -86,11 +86,11 @@ export default function ProductModal({
         <div className="flex flex-col lg:flex-row h-full overflow-y-auto lg:overflow-hidden">
           
           {/* Left Column: Image Area */}
-          <div className="w-full lg:w-1/2 relative bg-gray-100 min-h-[300px] lg:min-h-full group">
+          <div className="w-full lg:w-1/2 relative bg-slate-50 min-h-[300px] lg:min-h-full flex items-center justify-center p-4 group">
             <img
               src={images[currentImageIndex]}
               alt={`Fotografía industrial de ${product.name} - ${currentImageIndex + 1}`}
-              className="absolute inset-0 w-full h-full object-cover object-center transition-opacity duration-300"
+              className="max-w-full max-h-[360px] lg:max-h-[500px] w-auto h-auto object-contain object-center transition-opacity duration-300"
             />
             
             {images.length > 1 && (

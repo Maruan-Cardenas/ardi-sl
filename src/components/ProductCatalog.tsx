@@ -90,11 +90,11 @@ export default function ProductCatalog({
               className="group relative flex flex-col bg-white border border-gray-200 rounded-xl overflow-hidden hover:border-blue-300 transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
             >
               {/* Product Image Area */}
-              <div className="relative aspect-[4/3] w-full bg-gray-100 overflow-hidden">
+              <div className="relative aspect-[4/3] w-full bg-slate-50 flex items-center justify-center p-3 overflow-hidden">
                 <img
                   src={product.image}
                   alt={product.name}
-                  className="w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-700 ease-in-out"
+                  className="max-w-full max-h-full object-contain object-center group-hover:scale-105 transition-transform duration-500 ease-in-out"
                 />
                 
                 {/* Overlay Badge */}
