@@ -59,20 +59,27 @@ export default function ContactSection({ onSuccessNotification }: ContactSection
 
     setIsSubmitting(true);
     try {
-      const response = await fetch("/api/contact", {
+      const response = await fetch("https://api.emailjs.com/api/v1.0/email/send", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          nombre: formData.nombre,
-          email: formData.email,
-          telefono: formData.telefono,
-          asunto: formData.asunto,
-          mensaje: formData.mensaje,
+          service_id: "service_w3vsb5o",
+          template_id: "template_n5cf6oq",
+          user_id: "bv732UHE3Z6AotTt7",
+          template_params: {
+            nombre: formData.nombre,
+            email: formData.email,
+            telefono: formData.telefono,
+            asunto: formData.asunto,
+            mensaje: formData.mensaje,
+          },
         }),
       });
 
       if (!response.ok) {
-        throw new Error("Failed to send contact form");
+        const errorText = await response.text();
+        console.error("EmailJS error:", response.status, errorText);
+        throw new Error(errorText || "Failed to send contact form");
       }
 
       setIsSubmitted(true);
