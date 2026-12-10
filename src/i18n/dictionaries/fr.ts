@@ -379,6 +379,7 @@ export const fr: Dictionary = {
       errPhone: "Veuillez indiquer un téléphone pour que nous puissions vous contacter.",
       errMsg: "Le message doit contenir au moins 10 caractères explicatifs.",
       errPrivacy: "Vous devez accepter la politique de confidentialité pour envoyer la demande.",
+      errSend: "Impossible d'envoyer le message pour le moment. Veuillez réessayer ou nous contacter par téléphone.",
       msgSuccess: "Message envoyé avec succès ! Nous vous contacterons dans les plus brefs délais.",
       copied: "copié dans le presse-papiers"
     },

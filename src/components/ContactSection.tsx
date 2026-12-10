@@ -32,6 +32,7 @@ export default function ContactSection({ onSuccessNotification }: ContactSection
   });
 
   const [errors, setErrors] = useState<Record<string, string>>({});
+  const [submitError, setSubmitError] = useState<string | null>(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [copiedItem, setCopiedItem] = useState<string | null>(null);
@@ -51,18 +52,36 @@ export default function ContactSection({ onSuccessNotification }: ContactSection
     return Object.keys(errs).length === 0;
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    setSubmitError(null);
     if (!validate()) return;
 
     setIsSubmitting(true);
-    setTimeout(() => {
-      setIsSubmitting(false);
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          nombre: formData.nombre,
+          email: formData.email,
+          telefono: formData.telefono,
+          asunto: formData.asunto,
+          mensaje: formData.mensaje,
+        }),
+      });
+
+      if (!response.ok) {
+        throw new Error("Failed to send contact form");
+      }
+
       setIsSubmitted(true);
-      onSuccessNotification(
-        dictionary.components.contact.msgSuccess
-      );
-    }, 1000);
+      onSuccessNotification(dictionary.components.contact.msgSuccess);
+    } catch {
+      setSubmitError(dictionary.components.contact.errSend);
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const handleCopy = (text: string, label: string) => {
@@ -436,6 +455,14 @@ export default function ContactSection({ onSuccessNotification }: ContactSection
                       </p>
                     )}
                   </div>
+
+                  {/* Submit Error */}
+                  {submitError && (
+                    <div className="p-3.5 rounded-xl bg-rose-500/10 border border-rose-500/30 text-xs text-rose-300 flex items-center gap-2">
+                      <AlertCircle className="w-4 h-4 shrink-0 text-rose-400" />
+                      <span>{submitError}</span>
+                    </div>
+                  )}
 
                   {/* Submit Button */}
                   <div className="pt-2">

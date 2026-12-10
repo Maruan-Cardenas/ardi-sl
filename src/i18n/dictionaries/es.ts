@@ -377,6 +377,7 @@ export const es = {
       errPhone: "Indique un teléfono para que podamos contactarle.",
       errMsg: "El mensaje debe contener al menos 10 caracteres explicativos.",
       errPrivacy: "Debe aceptar la política de privacidad para enviar la consulta.",
+      errSend: "No se pudo enviar el mensaje en este momento. Inténtelo de nuevo o contáctenos por teléfono.",
       msgSuccess: "¡Mensaje enviado con éxito! Nos pondremos en contacto con usted a la mayor brevedad.",
       copied: "copiado al portapapeles"
     },
